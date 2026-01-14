@@ -16,7 +16,7 @@ This plugin interleaves video frames to reduce CPU and GPU usage.
 sed -i -e 's/project(obs-frame-interleave-filter/project(frame-interleave-filter/g' CMakeLists.txt
 
 %build
-%{cmake} -DLINUX_RPATH=OFF -DQT_VERSION=6 -DINSTALL_LICENSE_FILES:BOOL=OFF
+%{cmake} -DQT_VERSION=6 -DINSTALL_LICENSE_FILES:BOOL=OFF
 %{cmake_build}
 
 %install
