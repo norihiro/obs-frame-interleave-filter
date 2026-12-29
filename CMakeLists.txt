@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.12)
 
-project(obs-frame-interleave-filter VERSION 0.2.0)
+project(frame-interleave-filter VERSION 0.3.0)
 
 set(PLUGIN_AUTHOR "Norihiro Kamae")
 
