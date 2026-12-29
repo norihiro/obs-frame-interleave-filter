@@ -8,7 +8,6 @@ Build-Depends:
  cmake,
  obs-studio,
  libsimde-dev,
- qt6-base-dev, qt6-base-private-dev, libqt6svg6-dev, qt6-wayland,
  libxcb1-dev, libx11-xcb-dev, libwayland-dev, libglvnd-dev
 Standards-Version: 4.6.0
 Homepage: https://obsproject.com/forum/resources/obs-frame-interleave-filter.1618/
@@ -16,5 +15,5 @@ Homepage: https://obsproject.com/forum/resources/obs-frame-interleave-filter.161
 Package: frame-interleave-filter-for-obs
 Architecture: any
 Depends: ${shlibs:Depends}, ${misc:Depends}
-Description: template plugin plugin for OBS Studio
+Description: Frame interleave filter plugin for OBS Studio
 
